@@ -1,3 +1,7 @@
+*{
+    flex-wrap: wrap;
+}
+
 .header{
     position: ;
     display: flex;
@@ -105,4 +109,5 @@ img{
 .footer p{
     margin-left: 25px;
 }
+
 
